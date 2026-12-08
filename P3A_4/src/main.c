@@ -8,7 +8,7 @@ int main() {
     printf("----------MONOTONIC TIME (DELAY)---------\n");
 
     // Time set: 12/10/2026 12:40
-    InitMonotonicClock(date_time_to_Y2K(12, 10, 26, 12, 40, 0 ));
+    InitMonotonicClock(date_time_to_Y2K(12, 10, 26, 12, 30, 0 ));
 
     uint32_t current = 0;
     // uint64_t target_ticks = get_ticks_from_reset(); para el wait_until
